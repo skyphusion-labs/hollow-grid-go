@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.0 (2026-12-02)
+
+### Added
+
+- Rust Choir runs on a Cloudflare container again (#95).
+
+### Fixed
+
+- A running container image is replaced when the build changes (#96).
+- The transport does not enter a player as new when the store returns a Load error (#85).
+- The compose file binds the published port to host loopback.
+
 ## v0.1.7
 
 ### Security (K3 wave 5)
